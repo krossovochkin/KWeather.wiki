@@ -10,7 +10,7 @@
 |Kotlin Coroutines|1.3.7|https://github.com/Kotlin/kotlinx.coroutines/releases/latest|
 |Ktor|1.3.2|https://github.com/ktorio/ktor/releases/latest|
 |Kotlin serialization|0.20.0|https://github.com/Kotlin/kotlinx.serialization/releases|
-|Jetpack Compose|0.1.0-dev12|https://developer.android.com/jetpack/androidx/versions|
+|Jetpack Compose|0.1.0-dev11|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX UI|0.1.0-dev10|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX Core|1.4.0-alpha01|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX AppCompat|1.3.0-alpha01|https://developer.android.com/jetpack/androidx/versions|

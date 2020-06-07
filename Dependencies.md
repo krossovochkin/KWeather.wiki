@@ -18,3 +18,4 @@
 |AndroidX AppCompat|1.3.0-alpha01|https://developer.android.com/jetpack/androidx/versions|
 |Material Components|1.2.0-beta01|https://github.com/material-components/material-components-android/releases/latest|
 |Coil|0.11.0|https://github.com/coil-kt/coil/releases/latest|
+|Detekt|1.9.1|https://github.com/arturbosch/detekt/releases/latest (Update in root build.gradle)|

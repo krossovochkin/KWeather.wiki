@@ -11,6 +11,7 @@
 |Ktor|1.3.2|https://github.com/ktorio/ktor/releases/latest|
 |Kotlin serialization|0.20.0|https://github.com/Kotlin/kotlinx.serialization/releases|
 |SQLDelight|1.3.0|https://github.com/cashapp/sqldelight/releases/latest|
+|Kodein|7.0.0|https://github.com/Kodein-Framework/Kodein-DI/releases/latest|
 |Jetpack Compose|0.1.0-dev11|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX UI|0.1.0-dev10|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX Core|1.4.0-alpha01|https://developer.android.com/jetpack/androidx/versions|

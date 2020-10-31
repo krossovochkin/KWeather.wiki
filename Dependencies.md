@@ -14,6 +14,10 @@
 |SQLDelight|1.4.4|https://github.com/cashapp/sqldelight/releases/latest|
 |Kodein|7.1.0|https://github.com/Kodein-Framework/Kodein-DI/releases/latest|
 |Jetpack Compose|1.0.0-alpha04|https://developer.android.com/jetpack/androidx/versions|
+|Jetpack Compose Foundation|1.0.0-alpha06|https://developer.android.com/jetpack/androidx/versions|
+|Jetpack Compose Material|1.0.0-alpha06|https://developer.android.com/jetpack/androidx/versions|
+|Jetpack Compose Tooling|1.0.0-alpha06|https://developer.android.com/jetpack/androidx/versions|
+|Jetpack Compose Navigation|1.0.0-alpha01|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX Core|1.5.0-alpha04|https://developer.android.com/jetpack/androidx/versions|
 |AndroidX AppCompat|1.3.0-alpha02|https://developer.android.com/jetpack/androidx/versions|
 |Material Components|1.3.0-alpha03|https://github.com/material-components/material-components-android/releases/latest|
